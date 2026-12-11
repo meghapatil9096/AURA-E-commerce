@@ -1,0 +1,25 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Backend
+target/
+
+# Database files
+*.mv.db
+*.trace.db
+*.lock.db
+*.temp.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
